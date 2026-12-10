@@ -182,6 +182,7 @@ Sorted from newest to oldest:
 * [profiler-md](https://github.com/TomerAberbach/profiler-md) - Converts performance profiles to human and LLM friendly Markdown.
 ### Application Insights
 * [App Metrics](https://github.com/alhardy/AppMetrics) - App Metrics is an open-source and cross-platform .NET library used to record and report metrics within an application and reports it's health. See the docs for [more](https://alhardy.github.io/app-metrics-docs/getting-started/intro.html) details. 
+* [LogBrew .NET SDK](https://github.com/LogBrewCo/sdk/tree/main/dotnet/logbrew-dotnet) - Open-source .NET, ASP.NET Core, Entity Framework Core, and StackExchange.Redis SDK for request tracing, metrics, logs, and error tracking with a generous free tier and MCP access for coding agents.
 ### Analyzers
 * [Clr Heap Allocation Analyzer](https://marketplace.visualstudio.com/items?itemName=MukulSabharwal.ClrHeapAllocationAnalyzer) Clr Heap Allocation Analyzer is a Roslyn based Diagnostic Analyzer that is able to detect most allocations in code in the local method and bring them to your attention in Visual Studio.
 ### Load Testing
