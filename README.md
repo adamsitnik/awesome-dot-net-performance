@@ -180,6 +180,7 @@ Sorted from newest to oldest:
 * [Unchase.FluentPerformanceMeter](https://github.com/unchase/Unchase.FluentPerformanceMeter) - Free open-source and cross-platform .Net Standard 2.0 library that is designed for the method’s performance measurement
 * [codetrack](https://www.getcodetrack.com/) - Free .NET performance profiler and execution analyzer
 * [profiler-md](https://github.com/TomerAberbach/profiler-md) - Converts performance profiles to human and LLM friendly Markdown.
+* [DumpMiner](https://github.com/dudikeleti/DumpMiner) - Finds memory leaks, lock contention, thread pool starvation and hangs in a .NET memory dump, and shows the evidence. Free and open source, for Windows, macOS and Linux.
 ### Application Insights
 * [App Metrics](https://github.com/alhardy/AppMetrics) - App Metrics is an open-source and cross-platform .NET library used to record and report metrics within an application and reports it's health. See the docs for [more](https://alhardy.github.io/app-metrics-docs/getting-started/intro.html) details. 
 ### Analyzers
